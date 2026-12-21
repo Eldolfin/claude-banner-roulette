@@ -1,0 +1,6 @@
+{
+  "name": "banner-roulette",
+  "version": "0.1.0",
+  "description": "A random animated meme banner above the prompt (port of al-kot/pi-banner-roulette)",
+  "author": { "name": "Eldolfin" }
+}

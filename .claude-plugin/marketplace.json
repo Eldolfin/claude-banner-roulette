@@ -1,0 +1,5 @@
+{
+  "name": "claude-banner-roulette",
+  "owner": { "name": "Eldolfin" },
+  "plugins": [{ "name": "banner-roulette", "source": "./" }]
+}
